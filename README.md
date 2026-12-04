@@ -6,7 +6,7 @@ SQL Server and Power BI analysis of revenue, units sold, product-category profit
 
 ## Dashboard
 
-![Mexico Toy Sales dashboard showing revenue, units sold, gross profit, category performance, and top stores](images/dashboard.webp)
+![Mexico Toy Sales dashboard showing revenue, units sold, gross profit, category performance, and top stores](images/dashboard.png)
 
 [Download the Power BI report](powerbi/mexico_toy_sales.pbix)
 
