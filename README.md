@@ -45,7 +45,7 @@ The SQL scripts use `DATETRUNC`, which requires SQL Server 2022 or later when ru
 | `sql/02_product_category_sales.sql` | Revenue and gross profit by product category |
 | `sql/03_store_revenue_and_margins.sql` | Store revenue rankings, gross profit margins, and date-range validation |
 | `powerbi/mexico_toy_sales.pbix` | Completed Power BI report |
-| `images/dashboard.webp` | Dashboard preview |
+| `images/dashboard.png` | Dashboard preview |
 | `README.md` | Project overview, methodology, findings, recommendations, and limitations |
 
 ## Methodology and Metric Definitions
